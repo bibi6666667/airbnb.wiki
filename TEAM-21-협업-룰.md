@@ -3,8 +3,11 @@
 ### **1.** Branch Rules
 
 ```
-branch 만들 때  team21 > dev >  BE > feature_BE/XXX  (feature 브랜치 이름 - feature_BE/IssueNum)
-                               FE > feature_FE/XXX  (feature 브랜치 이름 - feature_FE/IssueNum)
+branch 만들 때  team21 > dev >  BE 
+                                  > BE/dev
+                                  > BE/feature 
+                               FE > FE/dev 
+                                  > FE/feature 
 ```
 
 ### **2.** Commit Message Rules
