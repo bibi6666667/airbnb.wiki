@@ -3,11 +3,12 @@
 ### **1.** Branch Rules
 
 ```
-branch 만들 때  team21 > dev >  BE 
-                                  > BE/dev
-                                  > BE/feature 
-                               FE > FE/dev 
-                                  > FE/feature 
+branch 만들 때  team21 > dev > BE/dev
+                               > BE/feature/AAA
+                               > BE/feature/BBB
+                           > FE/dev 
+                               > FE/feature/AAA
+                               > FE/feature/BBB
 ```
 
 ### **2.** Commit Message Rules
