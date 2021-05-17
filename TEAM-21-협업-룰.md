@@ -11,7 +11,7 @@ branch 만들 때  team21 > dev > BE/dev
                                > FE/feature/BBB
 ```
 
-### **2.** Commit Message Rules
+### **2.** Commit Message Rules (😀라노 적극 권장😀)
 
 - **add** : 새로운 기능 추가
   - feat -> add로 변경 
