@@ -22,8 +22,8 @@ branch 만들 때  team21 > dev > BE/dev
 - **test** : Test 관련한 코드의 추가, 수정
 - **chore** : (코드의 수정 없이) 설정을 변경
 - **예시**
-  - `add: 헤더 컴포넌트 완성`
-  - `docs: README.md 파일 일부 수정`
+  - `add: 헤더 컴포넌트 완성 #nn`
+  - `docs: README.md 파일 일부 수정 #mm`
 
 ### **3.** Code Review Rules (분업 시, PR 날릴 때 참고!)
 
