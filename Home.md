@@ -1,1 +1,1 @@
-Welcome to the airbnb wiki!
+🏡 Welcome to the airbnb wiki!
