@@ -5,3 +5,5 @@
 - [2021.05.21](https://github.com/bibi6666667/airbnb/wiki/회고-(2021.05.21))
 
 # 회의록
+- [2021.05.18 : [BE] DB 설계, ERD](https://github.com/bibi6666667/airbnb/wiki/%5BBE%5D-DB-설계,-ERD)
+- [2021.05.18 : [FE] 회의](https://github.com/bibi6666667/airbnb/wiki/%5BFE%5D-회의-0518)
