@@ -1,7 +1,7 @@
 ### 숙소 리스트 데이터 예시
 
 **JSON**  
-```json
+```
 {
     status: 200,
     reserve_info: {
@@ -18,7 +18,7 @@
                 bed_count: 1,
                 bathroom_count: 1,
                 options: {
-                    room_type: "원룸",
+                    &room_type: "원룸",
                     kitchen: true/false,
                     air_conditioner: true/false,
                     wifi: true/false,
