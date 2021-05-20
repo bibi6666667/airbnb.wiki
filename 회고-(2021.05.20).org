@@ -6,15 +6,3 @@
 
 ## Rano
 
-<div>
-<img
-    src="https://user-images.githubusercontent.com/33610315/118972713-d17b5880-b9ab-11eb-973a-f59af9b9416f.png"
-    width="100"
-/>
-<br/>
-    <span style="font-size: 20px; color: mintcream; font-weight: 700">이건 무엇인고...살려주세요..😭</span>
-</div>
-
-
-#### _**이건 무엇인고...살려주세요..**_ 😭
-
