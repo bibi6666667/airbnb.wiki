@@ -21,7 +21,6 @@ userId, roomId, checkIn, checkOut, 인원 정보 필요.
 - POST `/api/booking`
 - JSON으로 하자.
 - checkIn, checkOut, 인원, 총 금액을 JSON형식으로 Request 서버로 보내주세요 
-- 더 RESTful하게 하기
 
 ## 위시리스트 등록
 로그인 후 위시리스트 등록, 위시리스트 해제 가능
