@@ -6,12 +6,11 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 - GET `/api/rooms`
 모든 방을 조회함
 
-- POST `/api/rooms`
+- GET `/api/rooms`
 날짜(체크인/체크아웃), 요금, 인원 기준 가능한 방 조회
-  - request로 받을지? (프론트분들께 말씀드리기)
-  - queryString으로 받을지? 
+  - queryString  
 
-### 가격 그래프 그리기
+### 가격 그래프 그리기 (보류, 구현 해봐야 알거 같습니다)
 - POST 
   - 전체 숙소 갯수와 가격을 다 드리면 알아서 그려주시는 건지..
   - 아니면 범위를 보내주시면 해당하는 숙소 갯수를 리턴해 드리면 되는 건지..
