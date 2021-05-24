@@ -18,7 +18,8 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 ## 숙소 예약
 로그인 후 숙소예약, 숙소예약취소 가능
 userId, roomId, checkIn, checkOut, 인원 정보 필요.
-- POST `/api/booking/{userId}/{roomId}`
+- POST `/api/booking`
+- JSON으로 하자.
 - checkIn, checkOut, 인원, 총 금액을 JSON형식으로 Request 서버로 보내주세요 
 
 ## 위시리스트 등록
