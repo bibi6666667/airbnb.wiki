@@ -8,7 +8,7 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 
 - GET `/api/rooms`
 날짜(체크인/체크아웃), 요금, 인원 기준 가능한 방 조회
-  - queryString  
+  - queryString 으로 받기
 
 ### 가격 그래프 그리기 (3주차로 보류, 구현 해봐야 알거 같습니다)
 - POST 
@@ -21,6 +21,7 @@ userId, roomId, checkIn, checkOut, 인원 정보 필요.
 - POST `/api/booking`
 - JSON으로 하자.
 - checkIn, checkOut, 인원, 총 금액을 JSON형식으로 Request 서버로 보내주세요 
+- 더 RESTful하게 하기
 
 ## 위시리스트 등록
 로그인 후 위시리스트 등록, 위시리스트 해제 가능
