@@ -8,6 +8,7 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 | 3 | POST | `/api/booking` | 로그인 후 숙소 예약 가능 | 
 
 
+
 ## 숙소 조회
 - GET `/api/rooms`
 모든 방을 조회함
