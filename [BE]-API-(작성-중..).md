@@ -14,6 +14,45 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 ## 숙소 조회
 GET `/api/rooms`
 - 모든 방을 조회함
+```
+{
+  rooms: [
+    {
+      id: 1,
+      max: 3,
+      name: "숙소1",
+      rating: 4.82,
+      latitude: 37.49784,
+      longitude: 127.03029,
+      bedroomCount: 1,
+      bedCount: 1,
+      bathroomCount: 1,
+      address: "서울특별시 강남구 역삼동",
+      detailAddress: "824-7번지 4층",
+      commentCount: 62,
+      originalPrice: 80000,
+      salePrice: 72000,
+      flexibleRefund: false,
+      immediateBooking: true,
+      thumbnails: [
+            "https://a0.muscache.com/im/pictures/c45d08e5-f560-44f0-83fc-83290ccd1670.jpg?im_w=720",
+            "https://a0.muscache.com/im/pictures/e3258341-b4f3-4988-b958-bec903936a0b.jpg?im_w=720"
+      ],
+      options: {
+            kitchen: true,
+            airConditioner: true,
+            wifi: true,
+            freeParkingLot: true,
+            hairDryer: true
+      },
+      badges: [
+            "슈퍼호스트"
+      ]
+},
+...
+
+```
+
 
 GET `/api/rooms/.../...`
 - 날짜(체크인/체크아웃), 요금(최소요금~최대요금), 인원 기준 가능한 방 조회
