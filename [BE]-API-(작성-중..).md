@@ -62,7 +62,7 @@ GET `/api/rooms/.../...`
 ### 로그인 후 숙소예약, 숙소예약취소 가능.
 POST `/api/booking`
 - 숙소 예약
-- userId, roomId, checkIn, checkOut, 인원 정보 필요.
+- userId, roomId, checkIn, checkOut, price (총 가격) 인원 정보 필요.
 - 필요한 정보를 JSON형식으로 Request, 서버로 전송
 
 POST `/api/booking/cancel`
