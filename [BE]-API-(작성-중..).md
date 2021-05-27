@@ -4,7 +4,7 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 | No | Method | URL | 기능 |
 | --- | --- | --- | --- | 
 | 1 | GET | `/api/rooms` | 모든 방을 조회함 |
-| 2 | GET | `/api/rooms/.../...` | 체크인 날짜, 체크아웃 날짜, 최소요금, 최대요금, 인원 정보를 받아 가능한 방을 조회함 |
+| 2 | GET | `/api/filteredRooms` | 체크인 날짜, 체크아웃 날짜, 최소요금, 최대요금, 인원 정보를 받아 가능한 방을 조회함 |
 | 3 | POST | `/api/booking` | 숙소 예약 | 
 | 4 | POST | `/api/booking/cancel` | 숙소 예약 취소 |
 | 5 | POST | `/api/rooms/{userId}/wish/{roomId}` | 위시리스트 등록 |
@@ -54,7 +54,7 @@ GET `/api/rooms`
 ```
 
 
-GET `/api/rooms/.../...`
+GET `/api/filteredRooms`
 - 체크인 날짜, 체크아웃 날짜, 최소요금, 최대요금, 인원 정보를 받아 가능한 방을 조회함
 
 ## 숙소 예약 및 취소
