@@ -16,3 +16,4 @@
 # 회의록
 - [2021.05.18](https://github.com/bibi6666667/airbnb/wiki/회의록-(2021.05.18))
 - [2021.05.20](https://github.com/bibi6666667/airbnb/wiki/회의록-(2021.05.20))
+- [2021.05.27](https://github.com/bibi6666667/airbnb/wiki/회의록-(2021.05.27))
