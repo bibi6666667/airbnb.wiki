@@ -54,14 +54,14 @@ GET `/api/rooms`
 ```
 
 
-GET `/api/rooms`
-- 체크인 날짜, 체크아웃 날짜, 최소요금, 최대요금, 인원 정보를 받아 가능한 방을 조회함
+GET `/api/rooms?checkIn=2021-05-20&checkOut=2021-05-21&minPrice=55000&maxPrice=80000&numberOfPeople=2
+- 체크인 날짜, 체크아웃 날짜, 최소요금, 최대요금, 인원 정보를 queryString으로 받아 가능한 방을 조회함
 
 ## 숙소 예약 및 취소
 ### 로그인 후 숙소예약, 숙소예약취소 가능.
 POST `/api/booking`
 - 숙소 예약
-- userId, roomId, checkIn, checkOut, price (총 가격) 인원 정보 필요.
+- userId, roomId, checkIn, checkOut, price (총 가격), 인원 정보 필요.
 - 필요한 정보를 JSON형식으로 Request, 서버로 전송
 
 DELETE `/api/booking/{bookingId}`
