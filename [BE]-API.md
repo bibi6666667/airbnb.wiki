@@ -6,7 +6,7 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 | 1 | GET | `/api/rooms` | 모든 방을 조회함 |
 | 2 | GET | `/api/rooms` | 체크인 날짜, 체크아웃 날짜, 최소요금, 최대요금, 인원 정보를 받아 가능한 방을 조회함 |
 | 3 | POST | `/api/booking` | 숙소 예약 | 
-| 4 | DELETE | `/api/booking` | 숙소 예약 취소 |
+| 4 | DELETE | `/api/booking/{bookingId}` | 숙소 예약 취소 |
 | 5 | POST | `/api/rooms/{userId}/wish/{roomId}` | 위시리스트 등록 |
 | 6 | DELETE | `/api/rooms/{userId}/wish/..` | 위시리스트 해제 |
 
@@ -64,9 +64,8 @@ POST `/api/booking`
 - userId, roomId, checkIn, checkOut, price (총 가격) 인원 정보 필요.
 - 필요한 정보를 JSON형식으로 Request, 서버로 전송
 
-DELETE `/api/booking`
+DELETE `/api/booking/{bookingId}`
 - 숙소 예약 취소
-- 취소할 Booking을 Json으로 전송 
 
 ## 위시리스트 등록 및 해제
 ### 로그인 후 위시리스트 등록, 위시리스트 해제 가능
