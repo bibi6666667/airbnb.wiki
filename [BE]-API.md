@@ -66,8 +66,7 @@ POST `/api/booking`
 
 DELETE `/api/booking`
 - 숙소 예약 취소
-- userId, .. 정보 필요
-- 필요한 정보를 JSON형식으로 Request, 서버로 전송...? (프론트엔드분들에게 물어보기)
+- 취소할 Booking을 Json으로 전송 
 
 ## 위시리스트 등록 및 해제
 ### 로그인 후 위시리스트 등록, 위시리스트 해제 가능
