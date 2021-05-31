@@ -8,7 +8,7 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 | 3 | POST | `/api/booking` | 숙소 예약 | 
 | 4 | DELETE | `/api/booking/{bookingId}` | 숙소 예약 취소 |
 | 5 | POST | `/api/rooms/{userId}/wish/{roomId}` | 위시리스트 등록 |
-| 6 | DELETE | `/api/rooms/{userId}/wish/..` | 위시리스트 해제 |
+| 6 | DELETE | `/api/rooms/{userId}/wish/{roomId}` | 위시리스트 해제 |
 
 
 ## 숙소 조회
@@ -73,9 +73,8 @@ POST `/api/rooms/{userId}/wish/{roomId}`
 - 위시리스트 등록
 - userId, roomId 정보 필요.
 
-DELETE `/api/rooms/{userId}/wish/..` ?
+DELETE `/api/rooms/{userId}/wish/{roomId}` 
 - 위시리스트 해제
-- userId, .. 정보 필요.
 
 ---
 
