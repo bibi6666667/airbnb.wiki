@@ -54,7 +54,7 @@ GET `/api/rooms`
 ```
 
 
-GET `/api/rooms?checkIn=2021-05-20&checkOut=2021-05-21&minPrice=55000&maxPrice=80000&numberOfPeople=2
+GET `/api/rooms?checkIn=2021-05-20&checkOut=2021-05-21&minPrice=55000&maxPrice=80000&numberOfPeople=2`
 - 체크인 날짜, 체크아웃 날짜, 최소요금, 최대요금, 인원 정보를 queryString으로 받아 가능한 방을 조회함
 
 ## 숙소 예약 및 취소
