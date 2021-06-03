@@ -13,7 +13,7 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 
 
 ## 숙소 조회
-GET `/api/rooms`
+#### GET `/api/rooms`
 - 모든 방을 조회함
 ```
 {
@@ -55,34 +55,37 @@ GET `/api/rooms`
 ```
 
 
-GET `/api/rooms?checkIn=2021-05-20&checkOut=2021-05-21&minPrice=55000&maxPrice=80000&numberOfPeople=2`
+#### GET `/api/rooms?checkIn=2021-05-20&checkOut=2021-05-21&minPrice=55000&maxPrice=80000&numberOfPeople=2`
 - 체크인 날짜, 체크아웃 날짜, 최소요금, 최대요금, 인원 정보를 queryString으로 받아 가능한 방을 조회함
 
 ## 숙소 예약 및 취소
 ### 로그인 후 숙소예약, 숙소예약취소 가능.
-POST `/api/booking`
+#### POST `/api/booking`
 - 숙소 예약
 - userId, roomId, checkIn, checkOut, price (총 가격), 인원 정보 필요.
 - 필요한 정보를 JSON형식으로 Request, 서버로 전송
 
-DELETE `/api/booking/{bookingId}`
+#### DELETE `/api/booking/{bookingId}`
 - 숙소 예약 취소
 
 ## 위시리스트 등록 및 해제
 ### 로그인 후 위시리스트 등록, 위시리스트 해제 가능
-POST `/api/rooms/{userId}/wish/{roomId}`
+#### POST `/api/rooms/{userId}/wish/{roomId}`
 - 위시리스트 등록
 - userId, roomId 정보 필요.
 
-DELETE `/api/rooms/{userId}/wish/{roomId}` 
+#### DELETE `/api/rooms/{userId}/wish/{roomId}` 
 - 위시리스트 해제
 
-GET `/api/rooms/{userId}/wish`
+#### GET `/api/rooms/{userId}/wish`
 - 위시리스트 조회 
-
----
-
-## 가격 그래프 그리기 (3주차로 보류)
-- POST 
-  - 전체 숙소 갯수와 가격을 다 드리면 알아서 그려주시는 건지..
-  - 아니면 범위를 보내주시면 해당하는 숙소 갯수를 리턴해 드리면 되는 건지..
+- return 예시
+```json
+{
+    "wishList": [
+        1,
+        2,
+        3
+    ]
+}
+```
