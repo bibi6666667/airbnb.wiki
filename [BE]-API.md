@@ -9,7 +9,8 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
 | 4 | DELETE | `/api/booking/{bookingId}` | 숙소 예약 취소 |
 | 5 | POST | `/api/rooms/{userId}/wish/{roomId}` | 위시리스트 등록 |
 | 6 | DELETE | `/api/rooms/{userId}/wish/{roomId}` | 위시리스트 해제 |
-| 7 | GET  | `/api/rooms/{userId}/wish` | 위시리스트 조회 |
+| 7 | GET | `/api/rooms/{userId}/wish` | 위시리스트 조회 |
+| 8 | GET | `/login` | 로그인 (구글OAuth로 리다이렉트됨) |
 
 
 ## 숙소 조회
@@ -87,5 +88,16 @@ https://hackmd.io/7fB_MAUsR9qTdtxT_dAevQ
         2,
         3
     ]
+}
+```
+
+## 로그인
+####  GET `/login`
+- 로그인 (구글OAuth로 리다이렉트됨) 
+- response
+```
+{
+accessToken: "액세스토큰",
+tokenType: "bearer"
 }
 ```
